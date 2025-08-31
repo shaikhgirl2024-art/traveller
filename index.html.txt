@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRIP WITH US</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body class="bg-gradient-to-b from-blue-50 to-white text-gray-800 font-sans">
+
+  <!-- Header / Navbar -->
+  <header class="fixed w-full bg-white/80 backdrop-blur shadow-md z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-blue-600">🌍 TRIP WITH US</h1>
+      <nav class="space-x-6 text-lg font-medium">
+        <a href="#home" class="hover:text-blue-500 hover:scale-110 transition">Home</a>
+        <a href="#tour" class="hover:text-blue-500 hover:scale-110 transition">Tour</a>
+        <a href="#treks" class="hover:text-blue-500 hover:scale-110 transition">Treks</a>
+        <a href="#expedition" class="hover:text-blue-500 hover:scale-110 transition">Expedition</a>
+        <a href="#experience" class="hover:text-blue-500 hover:scale-110 transition">Experience</a>
+        <a href="#destination" class="hover:text-blue-500 hover:scale-110 transition">Destination</a>
+        <a href="#short-trips" class="hover:text-blue-500 hover:scale-110 transition">Short Trips</a>
+        <a href="#blog" class="hover:text-blue-500 hover:scale-110 transition">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');">
+    <div class="bg-black/50 p-8 rounded-2xl text-white">
+      <h2 class="text-5xl font-bold mb-4 animate-bounce">Discover the World with Us</h2>
+      <p class="text-xl mb-6">Adventure, Nature, and New Experiences Await You</p>
+      <a href="#tour" class="bg-blue-500 px-6 py-3 rounded-xl text-white font-semibold hover:bg-blue-600 transition">Start Your Journey</a>
+    </div>
+  </section>
+
+  <!-- Sections -->
+  <section id="tour" class="py-20 max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-blue-600">Tours</h2>
+    <p class="text-center text-lg mb-6">Join our guided tours to the most stunning locations worldwide. Explore cultures, cities, and landscapes.</p>
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <section id="treks" class="py-20 bg-gray-100 px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-green-600">Treks</h2>
+    <p class="text-center text-lg mb-6">Experience thrilling treks in mountains, valleys, and forests. Perfect for adventure lovers!</p>
+    <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <section id="expedition" class="py-20 px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-red-600">Expeditions</h2>
+    <p class="text-center text-lg mb-6">Take part in challenging expeditions that push your limits and bring unforgettable memories.</p>
+    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <section id="experience" class="py-20 bg-gray-100 px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-purple-600">Experiences</h2>
+    <p class="text-center text-lg mb-6">Live unique experiences like hot air balloon rides, desert safaris, and cultural immersions.</p>
+    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <section id="destination" class="py-20 px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-pink-600">Destinations</h2>
+    <p class="text-center text-lg mb-6">From tropical beaches to snowy mountains, choose your dream destination.</p>
+    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <section id="short-trips" class="py-20 bg-gray-100 px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-orange-600">Short Trips</h2>
+    <p class="text-center text-lg mb-6">Perfect weekend getaways and mini-adventures for a quick refresh.</p>
+    <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <section id="blog" class="py-20 px-6">
+    <h2 class="text-4xl font-bold text-center mb-8 text-blue-700">Blog</h2>
+    <p class="text-center text-lg mb-6">Read stories, tips, and travel guides from our explorers and travelers around the globe.</p>
+    <img src="https://images.unsplash.com/photo-1499696010181-9d0f4558b3ac" class="rounded-2xl shadow-lg mx-auto w-full md:w-2/3 hover:scale-105 transition">
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-600 text-white text-center py-6 mt-10">
+    <p class="text-lg">© 2025 TRIP WITH US | Designed with ❤️ for Travelers</p>
+  </footer>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    ScrollReveal().reveal('section', { delay: 200, distance: '50px', origin: 'bottom', interval: 200 });
+  </script>
+
+</body>
+</html>
